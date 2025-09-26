@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "image": "/headphones.jpeg",
+    "description": "Comfortable over-ear wireless headphones with noise cancellation.",
+    "price": 79.99
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "image": "/sw.jpeg",
+    "description": "Track your fitness and receive notifications on the go.",
+    "price": 129.0
+  },
+  {
+    "id": 3,
+    "name": "Bluetooth Speaker",
+    "image": "/bs.jpeg",
+    "description": "Portable speaker with rich bass and 12-hour battery life.",
+    "price": 49.5
+  },
+  {
+    "id": 4,
+    "name": "USB-C Charger",
+    "image": "/charger.webp",
+    "description": "Fast 30W USB-C wall charger compatible with most phones.",
+    "price": 19.99
+  }
+]
